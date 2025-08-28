@@ -22,7 +22,8 @@ ok()    { printf "✅ %s\n" "$*" | tee -a "$LOGFILE"; }
 confirm() {
   if (( YES || NO_PROMPT )); then return 0; fi
   read -r -p "$1 [y/N] " ans || true
-  [[ "${ans,,}" == "y" || "${ans,,}" == "yes" ]]
+  ans_lower=$(echo "$ans" | tr '[:upper:]' '[:lower:]')
+  [[ "$ans_lower" == "y" || "$ans_lower" == "yes" ]]
 }
 
 need_sudo() {

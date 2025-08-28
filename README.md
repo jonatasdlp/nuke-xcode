@@ -6,7 +6,7 @@ This script removes **Xcode** and related files from macOS safely.
 It provides confirmations, dry-run mode, process handling, logging, and receipt cleanup via `pkgutil`.  
 
 ## Usage  
-Clone the repo and make the script executable:  
+Clone the repo and make the script executable:
 ```bash
-chmod +x nuke-xcode.sh
+chmod +x script.sh
 ```
